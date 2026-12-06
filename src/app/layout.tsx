@@ -51,14 +51,14 @@ export const metadata: Metadata = {
     images: [
       {
         url: "https://neuroexe.xiaoyuan.gg/og/neuro-swarm-hero.png",
-        width: 683,
-        height: 1024,
+        width: 1200,
+        height: 630,
         alt: "Neuro-sama appearing inside the player's computer.",
       },
     ],
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     site: "@XiaoYuanGames",
     title: "NEURO.EXE — Unknown file detected",
     description:
@@ -66,6 +66,8 @@ export const metadata: Metadata = {
     images: [
       {
         url: "https://neuroexe.xiaoyuan.gg/og/neuro-swarm-hero.png",
+        width: 1200,
+        height: 630,
         alt: "Neuro-sama appearing inside the player's computer.",
       },
     ],

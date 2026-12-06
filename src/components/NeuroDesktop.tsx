@@ -2,7 +2,6 @@
 
 import {
   type CSSProperties,
-  type KeyboardEvent as ReactKeyboardEvent,
   type PointerEvent as ReactPointerEvent,
   useCallback,
   useEffect,
@@ -326,16 +325,6 @@ export function NeuroDesktop() {
     dialogueCursorRef.current = nextCursor;
     speakLine(pool[nextCursor]);
   }, [finishTyping, speakLine]);
-
-  const handleDialogueKeyDown = useCallback(
-    (event: ReactKeyboardEvent<HTMLDivElement>) => {
-      if (event.key === "Enter" || event.key === " ") {
-        event.preventDefault();
-        handleDialogueAdvance();
-      }
-    },
-    [handleDialogueAdvance],
-  );
 
   // Window stacking & management
   const openStack = useMemo(
@@ -870,14 +859,12 @@ export function NeuroDesktop() {
                 </div>
                 <small data-process-sub="">{protocol.processSub}</small>
               </div>
-              <div
+              <button
+                type="button"
                 className={`dialogue-box${isTyping ? " is-typing" : ""}`}
-                role="button"
-                tabIndex={0}
                 data-dialogue-box=""
                 aria-label="Click to hear more from Neuro"
                 onClick={handleDialogueAdvance}
-                onKeyDown={handleDialogueKeyDown}
               >
                 <div className="dialogue-meta">
                   <span className="speaker-tag">NEURO_AI // CH_01</span>
@@ -887,7 +874,7 @@ export function NeuroDesktop() {
                   <span data-dialogue-text="">{displayedDialogue}</span>
                   <em className="dialogue-caret" aria-hidden="true" />
                 </p>
-              </div>
+              </button>
             </div>
           </div>
 
