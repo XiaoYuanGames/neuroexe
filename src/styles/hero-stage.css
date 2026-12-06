@@ -1003,12 +1003,16 @@ h1#hero-title span::after {
   right: 20px;
   bottom: 18px;
   min-height: 92px;
+  margin: 0;
   padding: 13px 18px 15px;
   border-radius: var(--radius-win, 6px);
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   gap: 8px;
+  appearance: none;
+  text-align: left;
+  font: inherit;
   cursor: pointer;
   color: #f4f8ff;
   background: rgba(7, 12, 24, 0.92);
