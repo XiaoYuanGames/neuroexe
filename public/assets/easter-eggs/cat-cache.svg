@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 800 450">
+  <title>Midnight in the cache</title>
+  <defs>
+    <linearGradient id="sky" x2=".2" y2="1">
+      <stop stop-color="#242657"/><stop offset=".6" stop-color="#805ca6"/><stop offset="1" stop-color="#ffb3b1"/>
+    </linearGradient>
+    <pattern id="stars" width="174" height="121" patternUnits="userSpaceOnUse">
+      <path fill="#ffeacd" d="M46 23l2 8 6 2-6 2-2 8-2-8-6-2 6-2Z"/>
+      <circle cx="110" cy="80" r="2" fill="#fff"/><circle cx="14" cy="104" r="1.5" fill="#fff"/>
+    </pattern>
+    <pattern id="city" width="206" height="120" patternUnits="userSpaceOnUse">
+      <path d="M0 120V43H40V7H84V61H123V32H174V78H206V120" fill="#373060"/>
+      <path stroke="#ffc6bd" stroke-width="5" stroke-dasharray="6 7" d="M11 60h19M52 25h26M52 38h18M100 76h20M139 52h24M139 65h18"/>
+    </pattern>
+    <g id="cat" stroke="#271e45" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <path fill="currentColor" d="M-68 100Q-79 34-49-4Q-88-28-76-83L-76-137Q-72-149-36-111Q0-120 36-111Q72-149 76-137L76-83Q88-28 49-4Q79 34 68 100Z"/>
+      <path fill="#ff9ca7" stroke="none" d="M-65-123l17 18-18 12Zm130 0-17 18 18 12Z"/>
+      <path fill="#fff1da" stroke="none" d="M-46 96Q-42 29 0 27T46 96Z"/>
+      <path fill="none" d="M-43-61q8-11 17 0m52 0q8-11 17 0M-11-48q4 12 11 1 7 11 11-1M-56-46l-32-5m31 14-30 5m143-14 32-5m-31 14 30 5"/>
+      <path d="M-42-42h6m73 0h6" stroke="#ff9baa" stroke-width="9"/>
+      <path d="M-53-11Q0 5 53-11L48 6Q0 21-48 6Z" fill="#ff6394"/>
+      <circle cy="13" r="12" fill="#ffd682"/>
+      <g fill="currentColor"><ellipse cx="-40" cy="93" rx="26" ry="15"/><ellipse cx="40" cy="93" rx="26" ry="15"/></g>
+    </g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h800v450H0Z"/>
+  <path fill="url(#stars)" d="M0 0h800v300H0Z"/>
+  <path d="M490 47a80 80 0 1 1-83 125 94 94 0 0 0 83-125" fill="#ffe7ba"/>
+  <path fill="url(#city)" d="M0 240h800v120H0Z"/>
+  <path fill="#261f47" d="M0 359h800v91H0Z"/>
+  <path stroke="#ffc8b5" stroke-width="6" d="M0 362h800"/>
+  <use xlink:href="#cat" transform="translate(107 295) scale(.7)" color="#c3acf0"/>
+  <use xlink:href="#cat" transform="translate(691 295) scale(.7)" color="#8bd8da"/>
+  <use xlink:href="#cat" transform="translate(236 271) scale(.95)" color="#ffa97a"/>
+  <use xlink:href="#cat" transform="translate(564 271) scale(.95)" color="#b7bfe6"/>
+  <use xlink:href="#cat" transform="translate(400 256) scale(1.16)" color="#fff3de"/>
+</svg>

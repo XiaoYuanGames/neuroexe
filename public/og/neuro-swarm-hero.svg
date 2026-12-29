@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <title>NEURO.EXE — Unknown file detected</title>
+  <defs>
+    <radialGradient id="glow"><stop stop-color="#49378d"/><stop offset="1" stop-color="#0d0e16"/></radialGradient>
+  </defs>
+  <path fill="url(#glow)" d="M0 0h1200v630H0z"/>
+  <g fill="none" stroke="#ad96ff">
+    <circle cx="600" cy="211" r="133" opacity=".25" stroke-dasharray="2 7" stroke-width="6"/>
+    <circle cx="600" cy="211" r="110" opacity=".5"/>
+    <path stroke-linejoin="round" stroke-linecap="round" stroke-width="12" d="M546 265V157l108 108V157M582 265v-33m36-42v-33"/>
+  </g>
+  <g text-anchor="middle" fill="#fafaff">
+    <text x="600" y="460" font-family="sans-serif" font-size="112" font-weight="700">NEURO.EXE</text>
+    <text x="600" y="536" font-family="monospace" font-size="30" letter-spacing="5" fill="#cfc5ff">UNKNOWN FILE DETECTED</text>
+  </g>
+</svg>

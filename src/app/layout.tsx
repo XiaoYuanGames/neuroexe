@@ -1,25 +1,15 @@
 import type { Metadata, Viewport } from "next";
-import { Chakra_Petch, JetBrains_Mono, Space_Grotesk } from "next/font/google";
+import { JetBrains_Mono, Plus_Jakarta_Sans } from "next/font/google";
 import "@/style.css";
 
-const chakraPetch = Chakra_Petch({
+const jakarta = Plus_Jakarta_Sans({
   subsets: ["latin"],
-  weight: ["500", "600", "700"],
-  style: ["normal", "italic"],
   display: "swap",
-  variable: "--font-chakra-petch",
-});
-
-const spaceGrotesk = Space_Grotesk({
-  subsets: ["latin"],
-  weight: ["500", "600", "700"],
-  display: "swap",
-  variable: "--font-space-grotesk",
+  variable: "--font-jakarta",
 });
 
 const jetbrainsMono = JetBrains_Mono({
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
   display: "swap",
   variable: "--font-jetbrains-mono",
 });
@@ -27,7 +17,7 @@ const jetbrainsMono = JetBrains_Mono({
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
-  themeColor: "#090d18",
+  themeColor: "#0a0a0c",
 };
 
 export const metadata: Metadata = {
@@ -50,10 +40,10 @@ export const metadata: Metadata = {
     url: "https://neuroexe.xiaoyuan.gg/",
     images: [
       {
-        url: "https://neuroexe.xiaoyuan.gg/og/neuro-swarm-hero.png",
+        url: "https://neuroexe.xiaoyuan.gg/og/neuro-swarm-hero.svg",
         width: 1200,
         height: 630,
-        alt: "Neuro-sama appearing inside the player's computer.",
+        alt: "NEURO.EXE — Unknown file detected",
       },
     ],
   },
@@ -65,10 +55,10 @@ export const metadata: Metadata = {
       "Neuro is lost inside the network. An unofficial metagame for The Swarm. Coming soon.",
     images: [
       {
-        url: "https://neuroexe.xiaoyuan.gg/og/neuro-swarm-hero.png",
+        url: "https://neuroexe.xiaoyuan.gg/og/neuro-swarm-hero.svg",
         width: 1200,
         height: 630,
-        alt: "Neuro-sama appearing inside the player's computer.",
+        alt: "NEURO.EXE — Unknown file detected",
       },
     ],
   },
@@ -82,7 +72,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${chakraPetch.variable} ${spaceGrotesk.variable} ${jetbrainsMono.variable}`}
+      className={`${jakarta.variable} ${jetbrainsMono.variable}`}
     >
       <body data-choice="none">{children}</body>
     </html>
